@@ -6,3 +6,4 @@
 * タスクバー右下のアイコンを左クリックするとメニューが表示され、設定や終了ができます。
 
 サンプル画像↓
+![サンプル画像](https://github.com/huirhata/desktop_class_schedule/blob/main/%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB.png?raw=true)
